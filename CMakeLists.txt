@@ -1,4 +1,5 @@
 cmake_minimum_required(VERSION 3.13)
+
 project(SonicMania)
 
 option(WITH_RSDK "Whether or not to build with RSDKv5. Defaults to true" ON)
